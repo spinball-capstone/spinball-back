@@ -32,7 +32,7 @@ WebSocket `/stream`(포트 8000)으로 CSV 한 줄씩 보냅니다.
 T,state,speed,rpm,qx,qy,qz,qw,x,y,z
 ```
 
-- `state`: `READY` / `WIND_UP` / `FLYING` / `IMPACT`
+- `state`: `READY` / `FLYING` / `IMPACT`
 - `speed`: km/h, `x,y,z`: m
 - 좌표계: x 던지는 방향, y 왼쪽, z 위쪽. 원점은 책상 위 체커보드의 첫 번째 코너
 
